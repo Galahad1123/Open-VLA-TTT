@@ -3,7 +3,7 @@
   <h1>Open-VLA-TTT</h1>
   <p><strong>Test-time memory for vision-language-action models</strong></p>
   <p><a href="README.md">中文</a> · English</p>
-  <p><a href="#method-overview">Method overview</a> · <a href="#memory-variants">Memory variants</a> · <a href="#documentation">Documentation</a> · <a href="docs/portable-training.md">Quick start</a></p>
+  <p><a href="README.md#ttt-机制原理">TTT principles (中文)</a> · <a href="#method-overview">Method overview</a> · <a href="#memory-variants">Memory variants</a> · <a href="#documentation">Documentation</a> · <a href="docs/portable-training.md">Quick start</a></p>
 </div>
 
 ## Overview
@@ -59,6 +59,7 @@ Most detailed guides are maintained in Chinese; this English overview links to t
 
 | Topic | Entry points | Coverage |
 | --- | --- | --- |
+| TTT principles | [Derivation and intuition (Chinese)](README.md#ttt-机制原理) | k/v writes, gradients, query retrieval, inner/outer loops and numerical examples |
 | Complete usage guide | [Usage guide](docs/usage-guide.md) | Full original README: installation, training/resume, checkpoint conversion, rollout, tests and processor compatibility |
 | Deployment | [Portable setup](docs/portable-training.md) · [Machine profile](configs/machine.example.toml) | Model, data, cache and output paths |
 | Backbones | [Evo1-GR00T](docs/evo1-groot-baseline.md) · [Evo-1 snapshot](docs/evo1-snapshot.md) | Independent policies, initialization and local source organization |
